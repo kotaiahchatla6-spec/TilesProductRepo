@@ -32,7 +32,7 @@ public class TilesController implements Product {
 	@GetMapping("/details")
 	public String getProductDetails() {
 		// Implementation for retrieving product details
-		return "tiles";
+		return "tiles products";
 	}
 
 }
