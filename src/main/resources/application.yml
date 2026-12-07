@@ -1,0 +1,20 @@
+server:
+    port: 8086
+    
+spring:
+   application:
+    name: TilesProduct
+    
+   datasource:
+    url: jdbc:oracle:thin:@//host.docker.internal:1521/orclpdb
+    username: system
+    password: NewPassword123
+    driver-class-name: oracle.jdbc.OracleDriver
+    
+   jpa:
+        hibernate:
+          ddl-auto: update
+        show-sql: true
+        properties:
+          hibernate:
+            format_sql: true
